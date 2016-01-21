@@ -65,3 +65,4 @@ Công ty mà bạn đang làm tư vấn, công ty GigantoComputer, quyết đị
 	}
     }
 
+Khi một đối tượng computer được khởi tạo. Phương thức _description_ sẽ trả về văn bản _“You’re getting a computer.”_ Tới giờ mọi việc vẫn tốt đẹp. Nhưng một số khách hàng quyết định rằng họ muốn có một cái đĩa cứng trong máy tính. “Không vấn đề gì cả” - các lập viên trong công ty đáp. “Chúng ta chỉ cần chỉnh sửa mã nguồn lại một chút như sau:”
