@@ -52,9 +52,9 @@ Mẫu chiến lược Strategy đã được giới thiệu trước đây trong
 Đây là một ví dụ cho việc viết mã nguồn luôn đóng cho sự thay đổi.
 
 Công ty mà bạn đang làm tư vấn, công ty GigantoComputer, quyết định làm một cái máy vi tính mới. Đây là mã nguồn của lớp Computer:
-```
-public class Computer
-{
+
+    public class Computer
+    {
 	public Computer()
 	{
 	}
@@ -63,5 +63,5 @@ public class Computer
 	{
 		return "You're getting a computer.";
 	}
-}
-```
+    }
+
