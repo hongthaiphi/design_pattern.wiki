@@ -66,3 +66,35 @@ Công ty mà bạn đang làm tư vấn, công ty GigantoComputer, quyết đị
     }
 
 Khi một đối tượng computer được khởi tạo. Phương thức _description_ sẽ trả về văn bản _“You’re getting a computer.”_ Tới giờ mọi việc vẫn tốt đẹp. Nhưng một số khách hàng quyết định rằng họ muốn có một cái đĩa cứng trong máy tính. “Không vấn đề gì cả” - các lập viên trong công ty đáp. “Chúng ta chỉ cần chỉnh sửa mã nguồn lại một chút như sau:”
+
+
+    public class Computer
+    {
+	public Computer()
+	{
+	}
+	
+	public String description()
+	{
+		return "You're getting a computer and a disk.";
+	}
+    }
+
+Bây giờ khi một đối tượng computer được tạo và bạn gọi phương thức _description_, bạn sẽ nhận được văn bản _“You’re getting a computer and a disk.”_ Nhưng một vài khách hàng vẫn chưa hài lòng. Họ muốn thêm một cái màn hình nữa. Và thế là các lập trình viên phải chỉnh sửa tiếp như sau:
+
+
+    public class Computer
+    {
+	public Computer()
+	{
+	}
+	
+	public String description()
+	{
+		return "You're getting a computer and a disk and a monitor.";
+	}
+    }
+
+Bây giờ, khi bạn tạo một computer và gọi phương thức _description_ bạn sẽ thấy
+
+    You're getting a computer and a disk and a monitor.
